@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "b485690a7c97b3793a41dd57edfb05ac84343813",
-      "url": "https://github.com/ryantm/agenix/archive/b485690a7c97b3793a41dd57edfb05ac84343813.tar.gz",
-      "hash": "sha256-ftyJcr21FzMLq4hnzg3COo7gITOkJ4j+ey0miWCTU3U="
+      "revision": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
+      "url": "https://github.com/ryantm/agenix/archive/5e5b88a0c8e56f291a108c2fe9934054d9745b2e.tar.gz",
+      "hash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U="
     },
     "bqn-libs": {
       "type": "Git",
@@ -22,9 +22,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "32f07809431af37e60ca1b6faeb9315b871f4a5d",
-      "url": "https://github.com/mlochbaum/bqn-libs/archive/32f07809431af37e60ca1b6faeb9315b871f4a5d.tar.gz",
-      "hash": "sha256-EJcY2r4bZBrkEeepiNZlUwEX9j2TDa4lYxddvDAc2Sg="
+      "revision": "eb160bf4959c0ae77435e1f51fe72176bc9f4f4f",
+      "url": "https://github.com/mlochbaum/bqn-libs/archive/eb160bf4959c0ae77435e1f51fe72176bc9f4f4f.tar.gz",
+      "hash": "sha256-DxaVzePYDUdwAMj4TlPLa+7sT6B+lQnw2naYCD01Eww="
     },
     "emacs-gpu": {
       "type": "GitRelease",
@@ -41,7 +41,8 @@
       "version": "wayland-31.1",
       "revision": "e894df42ff8b7e32ecc5e1684456a81a92d1dc5c",
       "url": "https://codeberg.org/api/v1/repos/ezemtsov/emacs/archive/wayland-31.1.tar.gz",
-      "hash": "sha256-GuvBXTrHWkBBiEsSVD3zbsDbsH9J4aAP9d8sCoNTuWM="
+      "hash": "sha256-GuvBXTrHWkBBiEsSVD3zbsDbsH9J4aAP9d8sCoNTuWM=",
+      "frozen": true
     },
     "home-manager": {
       "type": "Git",
@@ -52,9 +53,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "7b4c5ec4bedaf1e062bbc1bcaeddbc6bd242aa1b",
-      "url": "https://github.com/nix-community/home-manager/archive/7b4c5ec4bedaf1e062bbc1bcaeddbc6bd242aa1b.tar.gz",
-      "hash": "sha256-iQ0ebhiVo64NktTnwft9hNxlFu4j5cvljVxyJaEVIP4="
+      "revision": "c216bf5a1f173b0481bd5c8c489ebe5595ecc68c",
+      "url": "https://github.com/nix-community/home-manager/archive/c216bf5a1f173b0481bd5c8c489ebe5595ecc68c.tar.gz",
+      "hash": "sha256-/0tELNnhdSnP+bHSdWiEe6KpfSwi6WrTnT9cm/jNkjA="
     },
     "impermanence": {
       "type": "Git",
@@ -65,9 +66,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "7b1d382faf603b6d264f58627330f9faa5cba149",
-      "url": "https://github.com/nix-community/impermanence/archive/7b1d382faf603b6d264f58627330f9faa5cba149.tar.gz",
-      "hash": "sha256-03+JxvzmfwRu+5JafM0DLbxgHttOQZkUtDWBmeUkN8Y="
+      "revision": "fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2",
+      "url": "https://github.com/nix-community/impermanence/archive/fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2.tar.gz",
+      "hash": "sha256-s0TeXWG5Ci75Y/Hzon0Z7NrN/fG773Rc54/z6oPFszQ="
     },
     "naersk": {
       "type": "Git",
@@ -78,9 +79,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "9aa07bb0256d300219b30622d2454e85f7f3667e",
-      "url": "https://github.com/nmattia/naersk/archive/9aa07bb0256d300219b30622d2454e85f7f3667e.tar.gz",
-      "hash": "sha256-thLTFbp9D5Qknmh8q/v4FRpLGphUSijT3E86cbLYTXo="
+      "revision": "5c7912af5141e323ff0bd25c95bd6d3b889b8c53",
+      "url": "https://github.com/nmattia/naersk/archive/5c7912af5141e323ff0bd25c95bd6d3b889b8c53.tar.gz",
+      "hash": "sha256-75jRkpI2iya4fd/FPOyE9+BuiAp/2sV/hYtwrj6IyME="
     },
     "napalm": {
       "type": "Git",
@@ -99,8 +100,8 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1080855.7a0f122f5090/nixexprs.tar.xz",
-      "hash": "sha256-EvoKOTtoIJ7Xflls2Nfo5WDcqjFJB0kuzwOz0nLWs0w="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1100280.3ec636362e18/nixexprs.tar.xz",
+      "hash": "sha256-17eNBI5Khe4JZaRkL5hRGPWf8MZ6qv+bWAr4V8YeKBw="
     },
     "nixpkgs-stable": {
       "type": "Channel",
@@ -118,9 +119,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3f4df219c0d9aa82710232324856755d51ef0b69",
-      "url": "https://github.com/oxalica/rust-overlay/archive/3f4df219c0d9aa82710232324856755d51ef0b69.tar.gz",
-      "hash": "sha256-NvjQLSztzad7ulLbvrYFKpz4pRrxZ34zKM7mTGEK1wk="
+      "revision": "0d0575988e4bb9ebc4cf1afb1cec1ceac0b5914e",
+      "url": "https://github.com/oxalica/rust-overlay/archive/0d0575988e4bb9ebc4cf1afb1cec1ceac0b5914e.tar.gz",
+      "hash": "sha256-6sLQgHX/V/yF8VrhmsJroujeRua1GY3nDTEpnY7tHF4="
     },
     "rustsec-advisory-db": {
       "type": "Git",
@@ -131,9 +132,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ef03605143a913024f864d2edf476adad5720c93",
-      "url": "https://github.com/RustSec/advisory-db/archive/ef03605143a913024f864d2edf476adad5720c93.tar.gz",
-      "hash": "sha256-KZzZnmnwIEEgpkCJVyILQ6Nxj5LUH6CIO7kafCuvDB8="
+      "revision": "ea60a296f48f91775a152ff3a0fea89e11001b2e",
+      "url": "https://github.com/RustSec/advisory-db/archive/ea60a296f48f91775a152ff3a0fea89e11001b2e.tar.gz",
+      "hash": "sha256-/uTXdsyISjhoHtqpV5AnFL4S5ZQQ0xCtBEg0fWeekgM="
     },
     "slam": {
       "type": "Git",

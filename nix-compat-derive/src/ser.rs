@@ -58,6 +58,7 @@ fn nix_serialize_impl(
         impl #impl_generics #crate_path::wire::ser::NixSerialize for #ty #ty_generics
             #where_clause
         {
+            #[allow(clippy::clone_on_copy)]
             async fn serialize<W>(&self, writer: &mut W) -> std::result::Result<(), W::Error>
                 where W: #crate_path::wire::ser::NixWrite
             {
