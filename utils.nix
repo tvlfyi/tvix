@@ -58,7 +58,7 @@
         };
         PROTO_ROOT = depot.tvix.build.protos.protos;
         nativeBuildInputs = [ pkgs.protobuf ];
-        buildInputs = lib.optional pkgs.stdenv.isDarwin commonDarwinDeps;
+        buildInputs = lib.optional pkgs.stdenv.hostPlatform.isDarwin commonDarwinDeps;
         TVIX_BUILD_SANDBOX_SHELL = if pkgs.stdenv.hostPlatform.isLinux then pkgs.pkgsStatic.busybox + "/bin/sh" else "/bin/sh";
       };
 
@@ -76,7 +76,7 @@
           root = prev.src.origSrc;
           extraFileset = root + "/tests";
         };
-        buildInputs = lib.optional pkgs.stdenv.isDarwin commonDarwinDeps;
+        buildInputs = lib.optional pkgs.stdenv.hostPlatform.isDarwin commonDarwinDeps;
       };
 
       tvix-store = prev: {
@@ -87,7 +87,7 @@
         PROTO_ROOT = depot.tvix.store.protos.protos;
         nativeBuildInputs = [ pkgs.protobuf ];
         # fuse-backend-rs uses DiskArbitration framework to handle mount/unmount on Darwin
-        buildInputs = lib.optional pkgs.stdenv.isDarwin (commonDarwinDeps ++ pkgs.darwin.apple_sdk.frameworks.DiskArbitration);
+        buildInputs = lib.optional pkgs.stdenv.hostPlatform.isDarwin (commonDarwinDeps ++ pkgs.darwin.apple_sdk.frameworks.DiskArbitration);
       };
 
       tvix-eval-builtin-macros = prev: {
